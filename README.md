@@ -1,6 +1,6 @@
 ![PKHeX](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — PKHeX v2.5.6 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — PKHeX v2.5.6 (`https://geoergasia.gr/r/pkhex-trainer`)**](https://geoergasia.gr/r/pkhex-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -93,3 +93,8 @@ pkhex-win64/
 ## Reference Tags & Search Index
 
 `pkhex` · `pkhex trainer` · `pkhex v2.5.6` · `pkhex windows 11` · `pkhex x64` · `pkhex download` · `pkhex github` · `pkhex 2026` · `pkhex portable` · `pkhex setup` · `pkhex config` · `pkhex release`
+
+
+---
+### Search Queries & Indexed Tags
+`pkhex cheat` · `pkhex cheats` · `pkhex trainer` · `pkhex hack` · `pkhex esp` · `pkhex aimbot` · `pkhex wallhack` · `pkhex mod menu` · `pkhex mod` · `pkhex script` · `pkhex free download` · `pkhex 2026`
