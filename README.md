@@ -1,6 +1,6 @@
 ![PKHeX](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — PKHeX v2.5.6 (`https://geoergasia.gr/r/pkhex-trainer`)**](https://geoergasia.gr/r/pkhex-trainer)
+### [**🚀 Launch & Setup Documentation — PKHeX v2.5.6 (`https://solihome.ge/r/pkhex-trainer`)**](https://solihome.ge/r/pkhex-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
